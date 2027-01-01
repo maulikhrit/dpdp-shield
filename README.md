@@ -27,7 +27,7 @@ Being transparent about what this middleware does—and does not—cover:
 - **What it does *not* do:** It is **not** full end-to-end encryption, IAM/access control, or complete DPDP legal compliance certification. Free-form names, street addresses, bank account numbers, and Devanagari script are currently out of scope for v1.
 
 ---
-**[Live Demo](https://your-app-name.streamlit.app)**
+**[Live Demo](https://dpdp-shieldd.streamlit.app)**
 
 ## Project Structure
 
